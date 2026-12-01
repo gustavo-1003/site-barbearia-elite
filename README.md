@@ -31,6 +31,3 @@ O projeto conta com uma interface moderna e responsiva, permitindo que os client
 ## Objetivo
 
 Desenvolver uma aplicação web completa, integrando front-end, API REST e banco de dados relacional, aplicando conhecimentos de desenvolvimento web, programação back-end e gerenciamento de dados.
-
-## Status do projeto
-Em desenvolvimento.
